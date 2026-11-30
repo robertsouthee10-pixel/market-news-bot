@@ -1,35 +1,5 @@
 {
  "seen": {
-  "abdfc144ca9aabee": 1795749156.371176,
-  "4a43010a272aeb3c": 1795749156.3711815,
-  "f1769cfa8f4fd838": 1795749156.3711843,
-  "ec5557879a82ee7f": 1795749156.3711863,
-  "c9a2bf7f00e56b4b": 1795749156.371188,
-  "b22479cf368445b1": 1795749156.37119,
-  "3f481196b8ac0a14": 1795749156.3711915,
-  "0a3f2100a6590292": 1795749156.3711934,
-  "e84d2a6740153632": 1795749156.3711946,
-  "7be1994b6b673ac3": 1795749156.3711958,
-  "759d3b7f20446114": 1795749156.3711975,
-  "0edd25f5bb2ef0bc": 1795749156.3711987,
-  "d6a6f38f68bfb70f": 1795749156.3712,
-  "d4f766ae15643222": 1795749156.3712018,
-  "584c847350c094f0": 1795749157.722864,
-  "ccb6cc8819261860": 1795749157.7228868,
-  "91660665eccc9419": 1795749157.7228909,
-  "8d155912f6613355": 1795749157.7228963,
-  "b18ee3299b18e122": 1795749157.7228994,
-  "aeec1c300f4e1b5a": 1795749157.722902,
-  "81e05b88cd17f70e": 1795749157.7229037,
-  "ce3d6ef9c42a3db7": 1795749157.722906,
-  "3a512c723e731833": 1795749157.722908,
-  "4a42e53f38287dbb": 1795749158.9906592,
-  "32c271b720a23d00": 1795749158.9906826,
-  "cba24cc6d97e2b0d": 1795749213.6314738,
-  "0da64c7b314c4686": 1795749214.9007437,
-  "0b8f7f2a667aa5da": 1795749214.9007647,
-  "f87fdaadebbd3808": 1795749214.900771,
-  "c5a6a482abe40841": 1795749216.140478,
   "aef7ac831254e42a": 1795782642.7947392,
   "ab6359ad59dad813": 1795782642.7947445,
   "f28a69fe0f5c2f35": 1795782642.7947474,
@@ -568,11 +538,11 @@
   "822db429e9e3d151": 1795994583.85441,
   "296712351bfb3bbd": 1795994583.8544123,
   "06f87e91c15b78ef": 1795994585.1387992,
-  "a3a01e8c13901105": 1795994585.1388202
+  "a3a01e8c13901105": 1795994585.1388202,
+  "2be9feccea431659": 1796012608.6951187,
+  "a03503d436588368": 1796012609.8949916
  },
  "recent": [
-  "Steady US job growth set to keep Fed’s focus on inflation",
-  "'US Aircraft Declares Emergency': Iran Activates Air Defences, Explosions Rock Qeshm & Hormuz",
   "WP: Iran Targeted U.S. Forces in Middle East Using Starlink for Drones, Infuriating Musk",
   "Kuwait summons Iranian ambassador, hands protest note over deadly drone attack",
   "Nvidia faces a troubling new threat in four countries",
@@ -610,25 +580,30 @@
   "US setting up bases in Horn of Africa, Kenya as Iran can reach West Asia facilities: IRGC",
   "OPEC+ Delays Crude Production Decision Until Next Year as Supply Glut Concerns Grow",
   "White House Says It Will Tighten China Export Curbs if Leak of Advanced AI Chips Is Confirmed",
-  "Dow and Nasdaq Futures Extend Rebound Ahead of November NFP Report"
+  "Dow and Nasdaq Futures Extend Rebound Ahead of November NFP Report",
+  "Trump says Nvidia’s next-generation chips could render Blackwell AI chip obsolete",
+  "Bank of Japan flags monthly core inflation could exceed 3% in 2027"
  ],
  "initialized": true,
- "last_alert": 1795994540.9734483,
+ "last_alert": 1796012539.3255324,
  "last_run": {
   "feeds_ok": 18,
   "feeds_failed": [],
-  "fetched": 111,
-  "new": 106,
+  "fetched": 134,
+  "new": 127,
   "rated": {
-   "low": 45,
-   "medium": 11,
+   "low": 0,
+   "medium": 2,
    "high": 0
   },
-  "posted": 10,
+  "posted": 2,
   "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 23 column 60 (char 4097)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 23 column 57 (char 4013)"
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 21 column 60 (char 3845)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 21 column 57 (char 4270)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 10 column 56 (char 1499)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 21 column 98 (char 4514)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 21 column 102 (char 4334)"
   ],
-  "time": "2026-11-29T23:23:05+00:00"
+  "time": "2026-11-30T04:23:29+00:00"
  }
 }
