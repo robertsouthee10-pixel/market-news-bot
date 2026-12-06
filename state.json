@@ -461,11 +461,14 @@
   "8675065b86cd11fd": 1796500131.571992,
   "d27c0c6d6e83f32d": 1796500131.5719936,
   "0dd9dfafac563931": 1796500131.571995,
-  "634f9bc00c1adb8a": 1796500131.5719974
+  "634f9bc00c1adb8a": 1796500131.5719974,
+  "33ddabf21be7b88d": 1796519967.8587506,
+  "204aa3b6631f7dee": 1796519969.0878997,
+  "6f75bfd9d31f3e00": 1796519970.3293152,
+  "da2a7d77555bf459": 1796519970.3293357,
+  "44efd177dbcd595b": 1796519970.3293402
  },
  "recent": [
-  "Oil prices slide as seasonal trading dip adds to glut outlook",
-  "Three oil tankers hit mines and explode in Strait of Hormuz – IRGC",
   "Iran is Stepping up Attacks in the Hormuz Strait. It is Now Hiding Boats Among Smugglers to Hit Ships.",
   "US nonfarm payrolls down by 6,000 in November",
   "Fed Chair Calls Trump to Discuss Strong US Economy",
@@ -503,27 +506,29 @@
   "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
   "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-  "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000"
+  "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
+  "Will the prospects for US-Iran dialogue improve after the meeting between Vice President JD Vance and officials from the UAE and Qatar?",
+  "Iran to lose all oil revenue by end of year, CIA chief says"
  ],
  "initialized": true,
- "last_alert": 1796500068.805609,
+ "last_alert": 1796519912.0483522,
  "last_run": {
   "feeds_ok": 18,
   "feeds_failed": [],
-  "fetched": 147,
-  "new": 144,
+  "fetched": 109,
+  "new": 105,
   "rated": {
-   "low": 32,
-   "medium": 10,
-   "high": 2
+   "low": 3,
+   "medium": 2,
+   "high": 0
   },
-  "posted": 4,
+  "posted": 2,
   "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 26 column 59 (char 4816)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 140 (char 4394)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 25 column 57 (char 4482)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 21 column 57 (char 4347)"
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 19 column 59 (char 3424)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 97 (char 4566)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 16 column 100 (char 3051)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 59 (char 4679)"
   ],
-  "time": "2026-12-05T19:48:51+00:00"
+  "time": "2026-12-06T01:19:30+00:00"
  }
 }
