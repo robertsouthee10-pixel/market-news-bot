@@ -752,10 +752,14 @@
   "d6f2a8b50f6affe7": 1797537821.506384,
   "96a8dbeca5d0b605": 1797537821.5064037,
   "8bf338d83364764a": 1797537822.7794464,
-  "766a92d4d5945f75": 1797537824.0516388
+  "766a92d4d5945f75": 1797537824.0516388,
+  "31288215bda33956": 1797550420.0415568,
+  "22eb79d4fd6f9d3f": 1797550420.041575,
+  "74051dec57e194e2": 1797550420.041579,
+  "093cbf9bb91dd76c": 1797550420.041585,
+  "e783cd337336a0e9": 1797550420.0415883
  },
  "recent": [
-  "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
   "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
   "Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear",
   "Nasdaq 100 extends rally to 3.1% as S&P 500 climbs 2.2%",
@@ -794,27 +798,33 @@
   "Gold Falls as Cheaper Gas Masks a Growing Inflation Risk",
   "Middle East mayhem as more tankers named in Hormuz, Basra and Fujairah attacks",
   "Chinese Companies Hunt for AI Chips in Europe, SE Asia",
-  "Iran: No deal without guarantees against renewed war"
+  "Iran: No deal without guarantees against renewed war",
+  "Iran moves to break US naval blockade"
  ],
  "initialized": true,
- "last_alert": 1797537646.7357433,
+ "last_alert": 1797550325.5447896,
  "last_run": {
-  "feeds_ok": 18,
-  "feeds_failed": [],
-  "fetched": 286,
-  "new": 267,
-  "rated": {
-   "low": 126,
-   "medium": 33,
-   "high": 8
-  },
-  "posted": 27,
-  "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 18 column 57 (char 3484)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 25 column 98 (char 4475)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 101 (char 4246)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 26 column 57 (char 5076)"
+  "feeds_ok": 16,
+  "feeds_failed": [
+   "https://news.google.com/rss/search?q=CPI+OR+%22jobs+report%22+OR+payro -> 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "https://news.google.com/rss/search?q=Nasdaq+OR+%22AI+chips%22+OR+%22ch -> 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
-  "time": "2026-12-17T20:03:44+00:00"
+  "fetched": 181,
+  "new": 155,
+  "rated": {
+   "low": 4,
+   "medium": 0,
+   "high": 1
+  },
+  "posted": 1,
+  "errors": [
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 18 column 57 (char 3434)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 100 (char 4339)",
+   "Claude: ValueError: no JSON array in model reply: [\n{\"id",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 13 column 59 (char 2402)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 22 column 57 (char 4561)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 26 column 150 (char 4673)"
+  ],
+  "time": "2026-12-17T23:33:40+00:00"
  }
 }
