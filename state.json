@@ -1,10 +1,5 @@
 {
  "seen": {
-  "31288215bda33956": 1797550420.0415568,
-  "22eb79d4fd6f9d3f": 1797550420.041575,
-  "74051dec57e194e2": 1797550420.041579,
-  "093cbf9bb91dd76c": 1797550420.041585,
-  "e783cd337336a0e9": 1797550420.0415883,
   "2caa8666e48e2ee7": 1797561729.508766,
   "31201420737ab542": 1797561730.7478828,
   "03830734dc72c81f": 1797561732.1066306,
@@ -1001,12 +996,17 @@
   "23c33bb7599549d0": 1797807207.9243734,
   "03ad357bf24af6b7": 1797807207.9243758,
   "619030bb17171918": 1797807207.924378,
-  "604f8122dc4a11cb": 1797807207.9243798
+  "604f8122dc4a11cb": 1797807207.9243798,
+  "527ed7404cbe12a0": 1797817597.2192056,
+  "22057dcaa42a692a": 1797817597.2192113,
+  "a505cae3a942898c": 1797817598.4818063,
+  "dfcf2963a3e50ebc": 1797817598.4818254,
+  "7a180a7924c2d976": 1797817600.0928338,
+  "c39bb0bd948d0a33": 1797817600.0928514,
+  "37467c114c1be3df": 1797817600.0928547,
+  "4fa71bf2a3c06e22": 1797817601.3101974
  },
  "recent": [
-  "Iran War Day 295: Iran Announces Hormuz Closure Because of Severe Weather",
-  "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-  "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
   "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown",
   "U.S. Markets Close Early for Christmas as Key Data Arrive Wednesday",
   "US payrolls set to trend negative as net migration reverses for first time since 1930s",
@@ -1043,24 +1043,29 @@
   "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
   "A New US-Israeli Regional Conspiracy Could Force Iran to Restart the War",
   "Senate Breaks 65-Year Streak, Fails to Advance $1 Trillion Defense Bill Over Iran Fight",
-  "Iran Ready to Facilitate Passage of Indian Ships Through Strait of Hormuz"
+  "Iran Ready to Facilitate Passage of Indian Ships Through Strait of Hormuz",
+  "Katz claims Eisenkot cancelled joint US-‘Israeli’ strike on Iran",
+  "Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It?",
+  "Brent crude oil prices are approaching the $91/barrel mark."
  ],
  "initialized": true,
  "last_alert": 1797807202.6377761,
  "last_run": {
   "feeds_ok": 18,
   "feeds_failed": [],
-  "fetched": 82,
-  "new": 56,
+  "fetched": 96,
+  "new": 83,
   "rated": {
-   "low": 24,
-   "medium": 7,
-   "high": 0
+   "low": 2,
+   "medium": 5,
+   "high": 1
   },
-  "posted": 4,
+  "posted": 3,
   "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 13 column 57 (char 2593)"
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 23 column 60 (char 4530)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 19 column 57 (char 3839)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 10 column 143 (char 1916)"
   ],
-  "time": "2026-12-20T22:53:27+00:00"
+  "time": "2026-12-21T01:46:41+00:00"
  }
 }
