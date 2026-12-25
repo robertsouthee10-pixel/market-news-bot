@@ -1,39 +1,5 @@
 {
  "seen": {
-  "cb503702614d6cc5": 1797913570.1476133,
-  "c9b1e6c985a2519a": 1797913570.1476197,
-  "e698b822177f882e": 1797913570.1476226,
-  "4e160f5a165b2ddb": 1797913570.147625,
-  "37d72c4b60ffd5d1": 1797913570.1476278,
-  "b4b8c314a5aae98b": 1797913570.1476295,
-  "cb34c87ece164793": 1797913570.1476314,
-  "ae3c77fd456b394c": 1797913570.1476326,
-  "4cb94168b4819595": 1797913570.1476345,
-  "aaa510863155f0d4": 1797913571.4258122,
-  "ac30f64ad61cd459": 1797913571.4258564,
-  "05e29fdd9b18ad7a": 1797913571.4258614,
-  "c3a5ba1ef327fe32": 1797913571.4258654,
-  "c8747a0d5b05a5e3": 1797913572.653955,
-  "fe3727385636b41f": 1797913573.8524768,
-  "40a5bb553c87ab36": 1797913573.8524997,
-  "24289a0d0cc7cf75": 1797913573.852502,
-  "0cfc9ea7d443a636": 1797913573.8525047,
-  "ba2d91748d5993a9": 1797913573.8525095,
-  "20a3902d614910b1": 1797913573.8525126,
-  "df884d2aa44bd26f": 1797913573.8525176,
-  "e951c8c0d61b767f": 1797913573.8525198,
-  "afa00c0989afaffe": 1797913573.8525221,
-  "d2885450134782ec": 1797913573.8525245,
-  "fb151fe4bddf6bcf": 1797913573.852527,
-  "95b3cd2bd886eabf": 1797913653.9922054,
-  "59264a710fa920c4": 1797913655.1953201,
-  "a9ab3a03979a1434": 1797913655.1953442,
-  "d5edf95faf0d54c7": 1797913655.1953483,
-  "4731fcc991715107": 1797913655.1953514,
-  "82e824fd69e6a5c6": 1797913655.1953564,
-  "d175230dedf80737": 1797913655.1953592,
-  "9900d5b242ce2dbb": 1797913655.1953614,
-  "dede2500513d5856": 1797913656.6830919,
   "1dbc1fe6ec2602bd": 1797940682.8710356,
   "9f1b3f9467e41404": 1797940682.871041,
   "b4cf05c3117204a8": 1797940682.8710442,
@@ -856,10 +822,18 @@
   "08a70f0f15d6f246": 1798163606.1757023,
   "8864f5b6be9349bf": 1798163606.1757045,
   "19b2f3917e3e51b9": 1798163606.1757073,
-  "5d0e99db88d7a2d1": 1798163607.3921335
+  "5d0e99db88d7a2d1": 1798163607.3921335,
+  "f661a42a2efaab3c": 1798187160.736708,
+  "be5fb312f22612a0": 1798187161.9593346,
+  "b41fbc1f7b45abd8": 1798187161.959357,
+  "515d7eae263c03ea": 1798187161.9593608,
+  "8a1fe6f6203ae523": 1798187161.9593644,
+  "380b85790c5e7a8c": 1798187161.959368,
+  "b594a3686467ce62": 1798187161.9593751,
+  "14881462baa8a7fe": 1798187161.959378,
+  "dec5b05a6ca53be6": 1798187161.959427
  },
  "recent": [
-  "Trump: Iran naval blockade greatest one in history",
   "Oil prices fall after Trump comments",
   "Trump's war with Iran poised to slog into the new year",
   "Trump Media’s 500 BTC move, PCE data, and more — Is Bitcoin’s recovery at risk?",
@@ -898,25 +872,27 @@
   "Traders Rebuild Some Risk Premium in Oil Prices",
   "Fed gets another warning as inflation reaches a 3-year high",
   "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-  "Iran Says 7 ‘Violating’ Oil Tankers Caught Fire After Hitting Mines In Hormuz Strait"
+  "Iran Says 7 ‘Violating’ Oil Tankers Caught Fire After Hitting Mines In Hormuz Strait",
+  "China urges US not to implement chip export restrictions"
  ],
  "initialized": true,
- "last_alert": 1798163582.907263,
+ "last_alert": 1798187121.15262,
  "last_run": {
   "feeds_ok": 18,
   "feeds_failed": [],
-  "fetched": 88,
-  "new": 82,
+  "fetched": 84,
+  "new": 84,
   "rated": {
-   "low": 28,
-   "medium": 3,
-   "high": 1
+   "low": 5,
+   "medium": 2,
+   "high": 2
   },
-  "posted": 2,
+  "posted": 1,
   "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 16 column 142 (char 3153)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 142 (char 4621)"
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 25 column 57 (char 4895)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 100 (char 4921)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 18 column 59 (char 3427)"
   ],
-  "time": "2026-12-25T01:53:27+00:00"
+  "time": "2026-12-25T08:26:01+00:00"
  }
 }
