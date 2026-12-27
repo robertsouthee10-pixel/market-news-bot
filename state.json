@@ -674,11 +674,25 @@
   "a81ec74dfed97e14": 1798324752.561298,
   "0960620d86c7a210": 1798324752.561318,
   "062ce4a63b91f880": 1798324752.5613215,
-  "54f7ec2d2c822ca5": 1798324752.5613241
+  "54f7ec2d2c822ca5": 1798324752.5613241,
+  "f8d3f3c544f6b94c": 1798336531.7115881,
+  "966f5d0e9a1de0dd": 1798336531.7115932,
+  "82b42f997ab0892d": 1798336532.9542964,
+  "e5db35ff3a259e2c": 1798336534.1827447,
+  "85cdb7d4adadeca7": 1798336534.1827655,
+  "ecb97b10c7cd8b79": 1798336534.1827693,
+  "1cff9ddbe620968c": 1798336534.1827724,
+  "8b5b246014f0e4da": 1798336534.1827755,
+  "3515c305ad81f0be": 1798336534.1827893,
+  "d7d3f7b079dee99f": 1798336534.1827958,
+  "07f7db7db589b6b0": 1798336534.1827993,
+  "e4dda1feac0ec207": 1798336534.1828017,
+  "1ec262b10795b2b4": 1798336534.1828039,
+  "e1c4431925564815": 1798336534.1828067,
+  "54480d70542ab3f3": 1798336534.1828094,
+  "a82ab62d22c975b9": 1798336534.1828115
  },
  "recent": [
-  "Iran Says 7 ‘Violating’ Oil Tankers Caught Fire After Hitting Mines In Hormuz Strait",
-  "China urges US not to implement chip export restrictions",
   "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
   "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
   "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
@@ -716,24 +730,26 @@
   "Kataib Hezbollah warns residents near Baghdad US embassy to move",
   "Iran says more tankers hit mines near Hormuz, with no outside confirmation",
   "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
-  "Israel says struck Hezbollah ‘chief of staff’ in Beirut"
+  "Israel says struck Hezbollah ‘chief of staff’ in Beirut",
+  "South Korea's KOSPI Faces Final Three Trading Days of the Year: Dividend Ex-Dates and FOMC Minutes to Set Direction, Foreign Selling Recovery in Focus",
+  "SK Hynix Starts Mass Production of 7th-Gen HBM4E"
  ],
  "initialized": true,
- "last_alert": 1798324769.6827543,
+ "last_alert": 1798336520.4675562,
  "last_run": {
   "feeds_ok": 18,
   "feeds_failed": [],
-  "fetched": 70,
-  "new": 48,
+  "fetched": 50,
+  "new": 41,
   "rated": {
-   "low": 23,
-   "medium": 2,
-   "high": 0
+   "low": 11,
+   "medium": 3,
+   "high": 2
   },
   "posted": 2,
   "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 57 (char 4040)"
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 22 column 100 (char 3939)"
   ],
-  "time": "2026-12-26T22:39:29+00:00"
+  "time": "2026-12-27T01:55:34+00:00"
  }
 }
