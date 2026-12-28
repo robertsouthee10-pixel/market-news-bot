@@ -1,14 +1,5 @@
 {
  "seen": {
-  "f661a42a2efaab3c": 1798187160.736708,
-  "be5fb312f22612a0": 1798187161.9593346,
-  "b41fbc1f7b45abd8": 1798187161.959357,
-  "515d7eae263c03ea": 1798187161.9593608,
-  "8a1fe6f6203ae523": 1798187161.9593644,
-  "380b85790c5e7a8c": 1798187161.959368,
-  "b594a3686467ce62": 1798187161.9593751,
-  "14881462baa8a7fe": 1798187161.959378,
-  "dec5b05a6ca53be6": 1798187161.959427,
   "f29536f7d7fb919e": 1798214073.766759,
   "8ef6461af62be5e5": 1798214074.9889207,
   "c8b6f100a7a8f8f4": 1798214074.9889445,
@@ -672,12 +663,52 @@
   "b128fc7e0429c68c": 1798427928.3786604,
   "78221d6f0e9973b7": 1798427928.3786814,
   "60ead2350a140d9e": 1798427982.3285043,
-  "1b378d71bfce3866": 1798427982.3285084
+  "1b378d71bfce3866": 1798427982.3285084,
+  "3fa3a5d757571684": 1798458983.3775618,
+  "c6338dd2c088484e": 1798458983.3775673,
+  "e487c729ca4fa6ec": 1798458983.3775702,
+  "a69d1ab4115c4858": 1798458983.3775735,
+  "78921a0a8be51ff4": 1798458983.3775759,
+  "340a1698c2710b79": 1798458983.3775778,
+  "535d3e8650ec74e5": 1798458983.3775797,
+  "c0ef1d2a28bad8bb": 1798458983.3775816,
+  "1c2d6ee8457e22d1": 1798458984.7226977,
+  "f78ba63cf3f064f2": 1798458984.7227182,
+  "5ec2dc51e679c06d": 1798458984.7227488,
+  "10b5e52eea359ea3": 1798458984.7227514,
+  "b5b758d9dec8fb47": 1798458984.722754,
+  "79365c978fcd455f": 1798458984.7227566,
+  "85f2b6739702e84e": 1798458984.7227595,
+  "c8759738fe8e7699": 1798458984.7227657,
+  "bb20f90bfb1c646e": 1798458984.7227683,
+  "44df54f38e38a916": 1798458984.7227714,
+  "ae33e8c751b432f5": 1798458984.7227743,
+  "e7145b4b29535052": 1798458984.7227764,
+  "f38a118119b236c7": 1798458984.7227786,
+  "74823e28ad8b0f8a": 1798458984.722781,
+  "58b86a07edc5e0ad": 1798458984.7227833,
+  "d675a74c54fa9a75": 1798458984.7227852,
+  "5fef3c024a30b620": 1798458984.7227879,
+  "f088af365411d4c3": 1798459047.8392832,
+  "ea5b9335c1aa9b2f": 1798459047.839304,
+  "24d38d77f28af409": 1798459047.8393085,
+  "d49a366184016d17": 1798459047.8393114,
+  "1887980886f6da5f": 1798459047.8393137,
+  "50128a09dc882f01": 1798459047.8393185,
+  "6092641c305671da": 1798459047.8393214,
+  "41a4db34e370a20d": 1798459047.8393252,
+  "1d61f5403b47c8a0": 1798459047.8393297,
+  "4bd8f7136bc7e409": 1798459047.839332,
+  "a5d9928a5b3c78f6": 1798459047.8393352,
+  "0c6ce1f7b801efe1": 1798459047.839337,
+  "cc1ba56b4b9f375d": 1798459047.839339,
+  "dc49fdfe3eac2960": 1798459047.8393414,
+  "901a01b1517a6191": 1798459047.8393445,
+  "2e6f3095ec6b6274": 1798459049.1939456,
+  "6bd4770dd21c27e5": 1798459049.1939657,
+  "b993d0c4ef627111": 1798459049.19397
  },
  "recent": [
-  "Meta’s Muse Hits 9.2 Million Daily Users, More Than Triple October’s, Citi Says. That’s Great News for Meta’s Ad Machine",
-  "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
-  "Trump’s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That’s Good News for Tesla and GE Vernova",
   "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
   "Egypt FM backs US-Iran talks, renews solidarity with Riyadh in call with Saudi counterpart - Foreign Affairs - Egypt",
   "China Pledges Response to US Chip Export Bill, Warns of Supply Disruption",
@@ -714,26 +745,31 @@
   "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
   "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
   "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That’s a Problem as AI Debt Markets Cool",
-  "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs"
+  "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+  "Stocks hit as US chip bill to become law, Trump announces Cuba strikes",
+  "Why is Nvidia stock falling today: China chip restrictions and shift to domestic AI processors weigh on NVDA",
+  "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips"
  ],
  "initialized": true,
- "last_alert": 1798427947.1229885,
+ "last_alert": 1798459001.7336144,
  "last_run": {
-  "feeds_ok": 18,
-  "feeds_failed": [],
-  "fetched": 119,
-  "new": 102,
-  "rated": {
-   "low": 17,
-   "medium": 9,
-   "high": 1
-  },
-  "posted": 6,
-  "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 7 column 142 (char 1252)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 11 column 96 (char 2203)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 18 column 141 (char 3325)"
+  "feeds_ok": 17,
+  "feeds_failed": [
+   "https://news.google.com/rss/search?q=%22oil+prices%22+OR+OPEC+OR+Iran+ -> 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
-  "time": "2026-12-28T03:19:42+00:00"
+  "fetched": 118,
+  "new": 118,
+  "rated": {
+   "low": 36,
+   "medium": 4,
+   "high": 3
+  },
+  "posted": 3,
+  "errors": [
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 13 column 143 (char 2908)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 25 column 145 (char 4393)",
+   "Claude: JSONDecodeError: Expecting ',' delimiter: line 17 column 59 (char 3306)"
+  ],
+  "time": "2026-12-28T11:57:29+00:00"
  }
 }
