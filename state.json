@@ -1050,10 +1050,30 @@
   "f24eebc85b25fb86": 1798757727.0312102,
   "1f58111329548a59": 1798757727.0312176,
   "e9fc8b2036740ec1": 1798757728.2053585,
-  "7453d349024b982d": 1798757729.3872428
+  "7453d349024b982d": 1798757729.3872428,
+  "ba654c31c73cfea5": 1798774055.4236727,
+  "2cd9ad97e027a371": 1798774055.4236777,
+  "debfea723ee1c432": 1798774055.4236803,
+  "4e43385014c8fc97": 1798774055.423682,
+  "3eca04dc071791b9": 1798774055.4236836,
+  "f2b28dbb16dbe38e": 1798774055.4236848,
+  "3b0bf5a6a3699e2d": 1798774055.4236908,
+  "8b8e61232e2f209c": 1798774055.4236925,
+  "a0351c2f181ab4de": 1798774055.4236944,
+  "1acc4e39d94da37a": 1798774055.4236958,
+  "c12273a691475094": 1798774055.4236975,
+  "814615636bdc53c0": 1798774055.423699,
+  "4cd3bb0646ef9288": 1798774056.589274,
+  "c692c5922946be55": 1798774056.5893013,
+  "70097cfed03e49f3": 1798774056.589305,
+  "7cc188517d5315d3": 1798774056.5893073,
+  "38343a6235d0a63c": 1798774056.5893102,
+  "6c32ff8438ccb46a": 1798774056.5893133,
+  "3c1f869c253602d4": 1798774056.5893164,
+  "df39faf5bc38b5d9": 1798774056.5893188,
+  "15a182723151bded": 1798774056.5893211
  },
  "recent": [
-  "Oil Prices Surge More Than 4% on Fears of Renewed US-Iran War...",
   "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
   "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case",
   "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
@@ -1092,27 +1112,28 @@
   "Iran’s Army says seven ‘violating’ tankers caught fire after hitting mines in Hormuz | The Daily Guardian - newspaper",
   "Trump hikes Canada auto tariffs to 35%",
   "Report: Trump to Decide ‘Within Days’ on Iran Strikes — Tehran Warns Its Forces Are ‘Locked and Loaded’",
-  "Oil prices surge 6% as Trump weighs renewed strikes on Iran"
+  "Oil prices surge 6% as Trump weighs renewed strikes on Iran",
+  "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory"
  ],
  "initialized": true,
  "last_alert": 1798757648.8985233,
  "last_run": {
-  "feeds_ok": 18,
-  "feeds_failed": [],
-  "fetched": 246,
-  "new": 239,
-  "rated": {
-   "low": 117,
-   "medium": 17,
-   "high": 5
-  },
-  "posted": 19,
-  "errors": [
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 24 column 57 (char 4492)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 25 column 57 (char 4505)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 26 column 57 (char 4666)",
-   "Claude: JSONDecodeError: Expecting ',' delimiter: line 23 column 57 (char 4542)"
+  "feeds_ok": 14,
+  "feeds_failed": [
+   "https://news.google.com/rss/search?q=%22Federal+Reserve%22+OR+FOMC+OR+ -> 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "https://news.google.com/rss/search?q=CPI+OR+%22jobs+report%22+OR+payro -> 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "https://news.google.com/rss/search?q=%22oil+prices%22+OR+OPEC+OR+Iran+ -> 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "https://news.google.com/rss/search?q=Nasdaq+OR+%22AI+chips%22+OR+%22ch -> 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
   ],
-  "time": "2026-12-31T22:55:29+00:00"
+  "fetched": 32,
+  "new": 21,
+  "rated": {
+   "low": 20,
+   "medium": 1,
+   "high": 0
+  },
+  "posted": 1,
+  "errors": [],
+  "time": "2027-01-01T03:27:36+00:00"
  }
 }
